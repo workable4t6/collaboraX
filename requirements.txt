@@ -1,0 +1,5 @@
+# CollaboraX is a Node.js app — pip does NOT install these.
+# On a new PC run:  npm install
+#
+# That reads package.json and installs all dependencies automatically.
+# You also need: Node.js 18+ and a .env file (copy from .env.example).

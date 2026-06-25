@@ -1,0 +1,17 @@
+# Render Blueprint — optional one-click deploy
+# https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: collaborax
+    runtime: node
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_URI
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: APP_URL
+        sync: false
